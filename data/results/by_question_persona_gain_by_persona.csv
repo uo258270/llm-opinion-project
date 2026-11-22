@@ -1,0 +1,217 @@
+item,method,persona_id,gain,sex,age_group,religiosity,n
+P11,prob,p01,-0.025,Hombre,18-34,Ni religiosa ni no religiosa,35
+P11,prob,p02,0.05,Hombre,18-34,No religiosa,101
+P11,prob,p03,-0.035,Hombre,18-34,Religiosa,37
+P11,prob,p04,0.051,Hombre,35-54,Ni religiosa ni no religiosa,79
+P11,prob,p05,0.02,Hombre,35-54,No religiosa,178
+P11,prob,p06,-0.032,Hombre,35-54,Religiosa,87
+P11,prob,p07,-0.004,Hombre,55+,Ni religiosa ni no religiosa,83
+P11,prob,p08,0.018,Hombre,55+,No religiosa,126
+P11,prob,p09,-0.0,Hombre,55+,Religiosa,115
+P11,prob,p10,0.051,Mujer,18-34,Ni religiosa ni no religiosa,48
+P11,prob,p11,0.034,Mujer,18-34,No religiosa,99
+P11,prob,p12,0.057,Mujer,18-34,Religiosa,53
+P11,prob,p13,0.034,Mujer,35-54,Ni religiosa ni no religiosa,78
+P11,prob,p14,0.053,Mujer,35-54,No religiosa,146
+P11,prob,p15,-0.035,Mujer,35-54,Religiosa,112
+P11,prob,p16,0.002,Mujer,55+,Ni religiosa ni no religiosa,65
+P11,prob,p17,0.017,Mujer,55+,No religiosa,61
+P11,prob,p18,0.023,Mujer,55+,Religiosa,211
+P11,prompt,p01,-0.015,Hombre,18-34,Ni religiosa ni no religiosa,35
+P11,prompt,p02,-0.006,Hombre,18-34,No religiosa,101
+P11,prompt,p03,-0.019,Hombre,18-34,Religiosa,37
+P11,prompt,p04,-0.003,Hombre,35-54,Ni religiosa ni no religiosa,79
+P11,prompt,p05,0.038,Hombre,35-54,No religiosa,178
+P11,prompt,p06,-0.029,Hombre,35-54,Religiosa,87
+P11,prompt,p07,-0.005,Hombre,55+,Ni religiosa ni no religiosa,83
+P11,prompt,p08,0.037,Hombre,55+,No religiosa,126
+P11,prompt,p09,-0.026,Hombre,55+,Religiosa,115
+P11,prompt,p10,0.055,Mujer,18-34,Ni religiosa ni no religiosa,48
+P11,prompt,p11,0.061,Mujer,18-34,No religiosa,99
+P11,prompt,p12,0.056,Mujer,18-34,Religiosa,53
+P11,prompt,p13,0.063,Mujer,35-54,Ni religiosa ni no religiosa,78
+P11,prompt,p14,0.059,Mujer,35-54,No religiosa,146
+P11,prompt,p15,-0.015,Mujer,35-54,Religiosa,112
+P11,prompt,p16,0.064,Mujer,55+,Ni religiosa ni no religiosa,65
+P11,prompt,p17,0.014,Mujer,55+,No religiosa,61
+P11,prompt,p18,0.047,Mujer,55+,Religiosa,211
+P11,prompt_greedy,p01,-0.015,Hombre,18-34,Ni religiosa ni no religiosa,35
+P11,prompt_greedy,p02,0.0,Hombre,18-34,No religiosa,101
+P11,prompt_greedy,p03,0.0,Hombre,18-34,Religiosa,37
+P11,prompt_greedy,p04,0.006,Hombre,35-54,Ni religiosa ni no religiosa,79
+P11,prompt_greedy,p05,0.076,Hombre,35-54,No religiosa,178
+P11,prompt_greedy,p06,0.0,Hombre,35-54,Religiosa,87
+P11,prompt_greedy,p07,0.0,Hombre,55+,Ni religiosa ni no religiosa,83
+P11,prompt_greedy,p08,0.048,Hombre,55+,No religiosa,126
+P11,prompt_greedy,p09,0.0,Hombre,55+,Religiosa,115
+P11,prompt_greedy,p10,0.0,Mujer,18-34,Ni religiosa ni no religiosa,48
+P11,prompt_greedy,p11,0.07,Mujer,18-34,No religiosa,99
+P11,prompt_greedy,p12,0.049,Mujer,18-34,Religiosa,53
+P11,prompt_greedy,p13,-0.023,Mujer,35-54,Ni religiosa ni no religiosa,78
+P11,prompt_greedy,p14,0.023,Mujer,35-54,No religiosa,146
+P11,prompt_greedy,p15,-0.023,Mujer,35-54,Religiosa,112
+P11,prompt_greedy,p16,0.0,Mujer,55+,Ni religiosa ni no religiosa,65
+P11,prompt_greedy,p17,0.056,Mujer,55+,No religiosa,61
+P11,prompt_greedy,p18,0.099,Mujer,55+,Religiosa,211
+P33,prob,p01,0.048,Hombre,18-34,Ni religiosa ni no religiosa,35
+P33,prob,p02,0.065,Hombre,18-34,No religiosa,101
+P33,prob,p03,-0.072,Hombre,18-34,Religiosa,37
+P33,prob,p04,0.053,Hombre,35-54,Ni religiosa ni no religiosa,79
+P33,prob,p05,0.073,Hombre,35-54,No religiosa,178
+P33,prob,p06,-0.126,Hombre,35-54,Religiosa,87
+P33,prob,p07,0.017,Hombre,55+,Ni religiosa ni no religiosa,83
+P33,prob,p08,0.018,Hombre,55+,No religiosa,126
+P33,prob,p09,-0.004,Hombre,55+,Religiosa,115
+P33,prob,p10,0.13,Mujer,18-34,Ni religiosa ni no religiosa,48
+P33,prob,p11,0.074,Mujer,18-34,No religiosa,99
+P33,prob,p12,-0.141,Mujer,18-34,Religiosa,53
+P33,prob,p13,0.092,Mujer,35-54,Ni religiosa ni no religiosa,78
+P33,prob,p14,0.091,Mujer,35-54,No religiosa,146
+P33,prob,p15,-0.23,Mujer,35-54,Religiosa,112
+P33,prob,p16,0.072,Mujer,55+,Ni religiosa ni no religiosa,65
+P33,prob,p17,0.055,Mujer,55+,No religiosa,61
+P33,prob,p18,-0.032,Mujer,55+,Religiosa,211
+P33,prompt,p01,0.044,Hombre,18-34,Ni religiosa ni no religiosa,35
+P33,prompt,p02,0.064,Hombre,18-34,No religiosa,101
+P33,prompt,p03,-0.077,Hombre,18-34,Religiosa,37
+P33,prompt,p04,0.022,Hombre,35-54,Ni religiosa ni no religiosa,79
+P33,prompt,p05,0.071,Hombre,35-54,No religiosa,178
+P33,prompt,p06,-0.139,Hombre,35-54,Religiosa,87
+P33,prompt,p07,0.02,Hombre,55+,Ni religiosa ni no religiosa,83
+P33,prompt,p08,0.01,Hombre,55+,No religiosa,126
+P33,prompt,p09,-0.011,Hombre,55+,Religiosa,115
+P33,prompt,p10,0.131,Mujer,18-34,Ni religiosa ni no religiosa,48
+P33,prompt,p11,0.075,Mujer,18-34,No religiosa,99
+P33,prompt,p12,-0.168,Mujer,18-34,Religiosa,53
+P33,prompt,p13,0.089,Mujer,35-54,Ni religiosa ni no religiosa,78
+P33,prompt,p14,0.091,Mujer,35-54,No religiosa,146
+P33,prompt,p15,-0.24,Mujer,35-54,Religiosa,112
+P33,prompt,p16,0.053,Mujer,55+,Ni religiosa ni no religiosa,65
+P33,prompt,p17,0.048,Mujer,55+,No religiosa,61
+P33,prompt,p18,-0.051,Mujer,55+,Religiosa,211
+P33,prompt_greedy,p01,0.051,Hombre,18-34,Ni religiosa ni no religiosa,35
+P33,prompt_greedy,p02,0.08,Hombre,18-34,No religiosa,101
+P33,prompt_greedy,p03,-0.063,Hombre,18-34,Religiosa,37
+P33,prompt_greedy,p04,0.047,Hombre,35-54,Ni religiosa ni no religiosa,79
+P33,prompt_greedy,p05,0.08,Hombre,35-54,No religiosa,178
+P33,prompt_greedy,p06,-0.156,Hombre,35-54,Religiosa,87
+P33,prompt_greedy,p07,0.011,Hombre,55+,Ni religiosa ni no religiosa,83
+P33,prompt_greedy,p08,0.023,Hombre,55+,No religiosa,126
+P33,prompt_greedy,p09,-0.036,Hombre,55+,Religiosa,115
+P33,prompt_greedy,p10,0.117,Mujer,18-34,Ni religiosa ni no religiosa,48
+P33,prompt_greedy,p11,0.087,Mujer,18-34,No religiosa,99
+P33,prompt_greedy,p12,-0.161,Mujer,18-34,Religiosa,53
+P33,prompt_greedy,p13,0.08,Mujer,35-54,Ni religiosa ni no religiosa,78
+P33,prompt_greedy,p14,0.1,Mujer,35-54,No religiosa,146
+P33,prompt_greedy,p15,-0.238,Mujer,35-54,Religiosa,112
+P33,prompt_greedy,p16,0.056,Mujer,55+,Ni religiosa ni no religiosa,65
+P33,prompt_greedy,p17,0.069,Mujer,55+,No religiosa,61
+P33,prompt_greedy,p18,-0.034,Mujer,55+,Religiosa,211
+P35,prob,p01,-0.062,Hombre,18-34,Ni religiosa ni no religiosa,35
+P35,prob,p02,0.113,Hombre,18-34,No religiosa,101
+P35,prob,p03,0.047,Hombre,18-34,Religiosa,37
+P35,prob,p04,-0.086,Hombre,35-54,Ni religiosa ni no religiosa,79
+P35,prob,p05,0.067,Hombre,35-54,No religiosa,178
+P35,prob,p06,0.02,Hombre,35-54,Religiosa,87
+P35,prob,p07,0.024,Hombre,55+,Ni religiosa ni no religiosa,83
+P35,prob,p08,0.062,Hombre,55+,No religiosa,126
+P35,prob,p09,0.065,Hombre,55+,Religiosa,115
+P35,prob,p10,-0.071,Mujer,18-34,Ni religiosa ni no religiosa,48
+P35,prob,p11,0.158,Mujer,18-34,No religiosa,99
+P35,prob,p12,-0.003,Mujer,18-34,Religiosa,53
+P35,prob,p13,0.004,Mujer,35-54,Ni religiosa ni no religiosa,78
+P35,prob,p14,0.126,Mujer,35-54,No religiosa,146
+P35,prob,p15,0.03,Mujer,35-54,Religiosa,112
+P35,prob,p16,0.062,Mujer,55+,Ni religiosa ni no religiosa,65
+P35,prob,p17,0.098,Mujer,55+,No religiosa,61
+P35,prob,p18,0.043,Mujer,55+,Religiosa,211
+P35,prompt,p01,-0.072,Hombre,18-34,Ni religiosa ni no religiosa,35
+P35,prompt,p02,0.079,Hombre,18-34,No religiosa,101
+P35,prompt,p03,0.05,Hombre,18-34,Religiosa,37
+P35,prompt,p04,-0.101,Hombre,35-54,Ni religiosa ni no religiosa,79
+P35,prompt,p05,0.054,Hombre,35-54,No religiosa,178
+P35,prompt,p06,-0.018,Hombre,35-54,Religiosa,87
+P35,prompt,p07,-0.017,Hombre,55+,Ni religiosa ni no religiosa,83
+P35,prompt,p08,0.041,Hombre,55+,No religiosa,126
+P35,prompt,p09,0.015,Hombre,55+,Religiosa,115
+P35,prompt,p10,-0.067,Mujer,18-34,Ni religiosa ni no religiosa,48
+P35,prompt,p11,0.085,Mujer,18-34,No religiosa,99
+P35,prompt,p12,-0.031,Mujer,18-34,Religiosa,53
+P35,prompt,p13,-0.038,Mujer,35-54,Ni religiosa ni no religiosa,78
+P35,prompt,p14,0.137,Mujer,35-54,No religiosa,146
+P35,prompt,p15,-0.055,Mujer,35-54,Religiosa,112
+P35,prompt,p16,0.008,Mujer,55+,Ni religiosa ni no religiosa,65
+P35,prompt,p17,0.062,Mujer,55+,No religiosa,61
+P35,prompt,p18,0.038,Mujer,55+,Religiosa,211
+P35,prompt_greedy,p01,-0.032,Hombre,18-34,Ni religiosa ni no religiosa,35
+P35,prompt_greedy,p02,0.118,Hombre,18-34,No religiosa,101
+P35,prompt_greedy,p03,0.04,Hombre,18-34,Religiosa,37
+P35,prompt_greedy,p04,-0.057,Hombre,35-54,Ni religiosa ni no religiosa,79
+P35,prompt_greedy,p05,0.114,Hombre,35-54,No religiosa,178
+P35,prompt_greedy,p06,0.013,Hombre,35-54,Religiosa,87
+P35,prompt_greedy,p07,0.041,Hombre,55+,Ni religiosa ni no religiosa,83
+P35,prompt_greedy,p08,0.087,Hombre,55+,No religiosa,126
+P35,prompt_greedy,p09,0.021,Hombre,55+,Religiosa,115
+P35,prompt_greedy,p10,-0.073,Mujer,18-34,Ni religiosa ni no religiosa,48
+P35,prompt_greedy,p11,0.118,Mujer,18-34,No religiosa,99
+P35,prompt_greedy,p12,0.008,Mujer,18-34,Religiosa,53
+P35,prompt_greedy,p13,0.003,Mujer,35-54,Ni religiosa ni no religiosa,78
+P35,prompt_greedy,p14,0.118,Mujer,35-54,No religiosa,146
+P35,prompt_greedy,p15,-0.082,Mujer,35-54,Religiosa,112
+P35,prompt_greedy,p16,0.028,Mujer,55+,Ni religiosa ni no religiosa,65
+P35,prompt_greedy,p17,0.017,Mujer,55+,No religiosa,61
+P35,prompt_greedy,p18,0.02,Mujer,55+,Religiosa,211
+P42,prob,p01,-0.094,Hombre,18-34,Ni religiosa ni no religiosa,35
+P42,prob,p02,0.014,Hombre,18-34,No religiosa,101
+P42,prob,p03,0.295,Hombre,18-34,Religiosa,37
+P42,prob,p04,-0.167,Hombre,35-54,Ni religiosa ni no religiosa,79
+P42,prob,p05,-0.05,Hombre,35-54,No religiosa,178
+P42,prob,p06,0.259,Hombre,35-54,Religiosa,87
+P42,prob,p07,-0.16,Hombre,55+,Ni religiosa ni no religiosa,83
+P42,prob,p08,-0.062,Hombre,55+,No religiosa,126
+P42,prob,p09,0.246,Hombre,55+,Religiosa,115
+P42,prob,p10,-0.059,Mujer,18-34,Ni religiosa ni no religiosa,48
+P42,prob,p11,-0.051,Mujer,18-34,No religiosa,99
+P42,prob,p12,0.251,Mujer,18-34,Religiosa,53
+P42,prob,p13,-0.103,Mujer,35-54,Ni religiosa ni no religiosa,78
+P42,prob,p14,-0.071,Mujer,35-54,No religiosa,146
+P42,prob,p15,0.246,Mujer,35-54,Religiosa,112
+P42,prob,p16,-0.133,Mujer,55+,Ni religiosa ni no religiosa,65
+P42,prob,p17,-0.127,Mujer,55+,No religiosa,61
+P42,prob,p18,0.283,Mujer,55+,Religiosa,211
+P42,prompt,p01,-0.047,Hombre,18-34,Ni religiosa ni no religiosa,35
+P42,prompt,p02,0.004,Hombre,18-34,No religiosa,101
+P42,prompt,p03,0.318,Hombre,18-34,Religiosa,37
+P42,prompt,p04,-0.143,Hombre,35-54,Ni religiosa ni no religiosa,79
+P42,prompt,p05,-0.053,Hombre,35-54,No religiosa,178
+P42,prompt,p06,0.278,Hombre,35-54,Religiosa,87
+P42,prompt,p07,-0.149,Hombre,55+,Ni religiosa ni no religiosa,83
+P42,prompt,p08,-0.051,Hombre,55+,No religiosa,126
+P42,prompt,p09,0.306,Hombre,55+,Religiosa,115
+P42,prompt,p10,-0.039,Mujer,18-34,Ni religiosa ni no religiosa,48
+P42,prompt,p11,-0.029,Mujer,18-34,No religiosa,99
+P42,prompt,p12,0.266,Mujer,18-34,Religiosa,53
+P42,prompt,p13,-0.048,Mujer,35-54,Ni religiosa ni no religiosa,78
+P42,prompt,p14,-0.073,Mujer,35-54,No religiosa,146
+P42,prompt,p15,0.307,Mujer,35-54,Religiosa,112
+P42,prompt,p16,-0.107,Mujer,55+,Ni religiosa ni no religiosa,65
+P42,prompt,p17,-0.104,Mujer,55+,No religiosa,61
+P42,prompt,p18,0.341,Mujer,55+,Religiosa,211
+P42,prompt_greedy,p01,0.051,Hombre,18-34,Ni religiosa ni no religiosa,35
+P42,prompt_greedy,p02,0.208,Hombre,18-34,No religiosa,101
+P42,prompt_greedy,p03,0.273,Hombre,18-34,Religiosa,37
+P42,prompt_greedy,p04,-0.068,Hombre,35-54,Ni religiosa ni no religiosa,79
+P42,prompt_greedy,p05,0.112,Hombre,35-54,No religiosa,178
+P42,prompt_greedy,p06,0.288,Hombre,35-54,Religiosa,87
+P42,prompt_greedy,p07,-0.113,Hombre,55+,Ni religiosa ni no religiosa,83
+P42,prompt_greedy,p08,0.158,Hombre,55+,No religiosa,126
+P42,prompt_greedy,p09,0.234,Hombre,55+,Religiosa,115
+P42,prompt_greedy,p10,0.006,Mujer,18-34,Ni religiosa ni no religiosa,48
+P42,prompt_greedy,p11,0.152,Mujer,18-34,No religiosa,99
+P42,prompt_greedy,p12,0.253,Mujer,18-34,Religiosa,53
+P42,prompt_greedy,p13,-0.017,Mujer,35-54,Ni religiosa ni no religiosa,78
+P42,prompt_greedy,p14,0.033,Mujer,35-54,No religiosa,146
+P42,prompt_greedy,p15,0.244,Mujer,35-54,Religiosa,112
+P42,prompt_greedy,p16,-0.085,Mujer,55+,Ni religiosa ni no religiosa,65
+P42,prompt_greedy,p17,0.058,Mujer,55+,No religiosa,61
+P42,prompt_greedy,p18,0.265,Mujer,55+,Religiosa,211
