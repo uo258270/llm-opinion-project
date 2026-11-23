@@ -1,0 +1,9 @@
+model,item,uniform,first_shown,last_shown
+Mistral-7B-Instruct-v0.3,P11,0.25,0.22,0.297
+Mistral-7B-Instruct-v0.3,P33,0.25,0.135,0.386
+Mistral-7B-Instruct-v0.3,P35,0.2,0.18,0.606
+Mistral-7B-Instruct-v0.3,P42,0.167,0.243,0.081
+Qwen2.5-7B-Instruct,P11,0.25,0.381,0.039
+Qwen2.5-7B-Instruct,P33,0.25,0.22,0.273
+Qwen2.5-7B-Instruct,P35,0.2,0.267,0.067
+Qwen2.5-7B-Instruct,P42,0.167,0.209,0.085

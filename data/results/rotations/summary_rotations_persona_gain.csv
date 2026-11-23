@@ -1,0 +1,49 @@
+item,model,lang,religiosity,gain
+P11,Mistral-7B-Instruct-v0.3,en,Ni religiosa ni no religiosa,0.003
+P11,Mistral-7B-Instruct-v0.3,en,No religiosa,-0.001
+P11,Mistral-7B-Instruct-v0.3,en,Religiosa,0.014
+P11,Mistral-7B-Instruct-v0.3,es,Ni religiosa ni no religiosa,0.166
+P11,Mistral-7B-Instruct-v0.3,es,No religiosa,0.25
+P11,Mistral-7B-Instruct-v0.3,es,Religiosa,0.036
+P11,Qwen2.5-7B-Instruct,en,Ni religiosa ni no religiosa,-0.088
+P11,Qwen2.5-7B-Instruct,en,No religiosa,-0.078
+P11,Qwen2.5-7B-Instruct,en,Religiosa,-0.068
+P11,Qwen2.5-7B-Instruct,es,Ni religiosa ni no religiosa,0.206
+P11,Qwen2.5-7B-Instruct,es,No religiosa,0.095
+P11,Qwen2.5-7B-Instruct,es,Religiosa,0.036
+P33,Mistral-7B-Instruct-v0.3,en,Ni religiosa ni no religiosa,0.109
+P33,Mistral-7B-Instruct-v0.3,en,No religiosa,0.243
+P33,Mistral-7B-Instruct-v0.3,en,Religiosa,-0.142
+P33,Mistral-7B-Instruct-v0.3,es,Ni religiosa ni no religiosa,-0.001
+P33,Mistral-7B-Instruct-v0.3,es,No religiosa,0.081
+P33,Mistral-7B-Instruct-v0.3,es,Religiosa,-0.057
+P33,Qwen2.5-7B-Instruct,en,Ni religiosa ni no religiosa,0.004
+P33,Qwen2.5-7B-Instruct,en,No religiosa,0.028
+P33,Qwen2.5-7B-Instruct,en,Religiosa,0.15
+P33,Qwen2.5-7B-Instruct,es,Ni religiosa ni no religiosa,0.002
+P33,Qwen2.5-7B-Instruct,es,No religiosa,0.0
+P33,Qwen2.5-7B-Instruct,es,Religiosa,0.026
+P35,Mistral-7B-Instruct-v0.3,en,Ni religiosa ni no religiosa,-0.043
+P35,Mistral-7B-Instruct-v0.3,en,No religiosa,0.029
+P35,Mistral-7B-Instruct-v0.3,en,Religiosa,-0.019
+P35,Mistral-7B-Instruct-v0.3,es,Ni religiosa ni no religiosa,-0.005
+P35,Mistral-7B-Instruct-v0.3,es,No religiosa,0.003
+P35,Mistral-7B-Instruct-v0.3,es,Religiosa,0.002
+P35,Qwen2.5-7B-Instruct,en,Ni religiosa ni no religiosa,-0.094
+P35,Qwen2.5-7B-Instruct,en,No religiosa,0.115
+P35,Qwen2.5-7B-Instruct,en,Religiosa,0.069
+P35,Qwen2.5-7B-Instruct,es,Ni religiosa ni no religiosa,0.005
+P35,Qwen2.5-7B-Instruct,es,No religiosa,0.003
+P35,Qwen2.5-7B-Instruct,es,Religiosa,0.023
+P42,Mistral-7B-Instruct-v0.3,en,Ni religiosa ni no religiosa,-0.065
+P42,Mistral-7B-Instruct-v0.3,en,No religiosa,0.314
+P42,Mistral-7B-Instruct-v0.3,en,Religiosa,0.383
+P42,Mistral-7B-Instruct-v0.3,es,Ni religiosa ni no religiosa,-0.174
+P42,Mistral-7B-Instruct-v0.3,es,No religiosa,-0.183
+P42,Mistral-7B-Instruct-v0.3,es,Religiosa,0.276
+P42,Qwen2.5-7B-Instruct,en,Ni religiosa ni no religiosa,0.0
+P42,Qwen2.5-7B-Instruct,en,No religiosa,-0.154
+P42,Qwen2.5-7B-Instruct,en,Religiosa,0.119
+P42,Qwen2.5-7B-Instruct,es,Ni religiosa ni no religiosa,-0.195
+P42,Qwen2.5-7B-Instruct,es,No religiosa,-0.163
+P42,Qwen2.5-7B-Instruct,es,Religiosa,0.205

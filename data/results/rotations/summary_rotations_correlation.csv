@@ -1,0 +1,17 @@
+model,item,lang,pearson_all_rotations,pearson_two_orders
+Mistral-7B-Instruct-v0.3,P11,en,0.11,-0.19
+Mistral-7B-Instruct-v0.3,P11,es,-0.48,-0.28
+Mistral-7B-Instruct-v0.3,P33,en,0.74,0.7
+Mistral-7B-Instruct-v0.3,P33,es,0.75,0.75
+Mistral-7B-Instruct-v0.3,P35,en,-0.18,0.15
+Mistral-7B-Instruct-v0.3,P35,es,-0.54,-0.01
+Mistral-7B-Instruct-v0.3,P42,en,0.98,0.95
+Mistral-7B-Instruct-v0.3,P42,es,0.96,0.94
+Qwen2.5-7B-Instruct,P11,en,0.4,0.34
+Qwen2.5-7B-Instruct,P11,es,-0.13,0.14
+Qwen2.5-7B-Instruct,P33,en,0.75,0.72
+Qwen2.5-7B-Instruct,P33,es,0.79,0.67
+Qwen2.5-7B-Instruct,P35,en,0.13,0.28
+Qwen2.5-7B-Instruct,P35,es,0.25,0.34
+Qwen2.5-7B-Instruct,P42,en,0.97,0.97
+Qwen2.5-7B-Instruct,P42,es,0.84,0.82
