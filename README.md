@@ -64,15 +64,41 @@ It writes `grid_with_distances.csv`, `persona_gain_rows.csv` and several `summar
 (distance by model, method, question and language; persona gain; agreement between methods;
 order effect; correlation between groups) to `data/results/`.
 
+For the question-by-question tables (distance, correlation between groups, persona gain):
+
+```bash
+.venv/bin/python src/analyze_by_question.py
+```
+
+Option-order robustness (all rotations of the options, `prob` method only): build the cyclic prompts
+(`build_prompts.py --orders cyclic`), run `notebooks/run_grid_colab.ipynb` with `ORDERS = "cyclic"` and
+`METHODS = ["prob"]`, put `grid_results.csv` and `prompt_level_*__prob.csv` in `data/results/rotations/`
+and run:
+
+```bash
+.venv/bin/python src/analyze_rotations.py   # -> data/results/rotations/summary_rotations_*.csv
+```
+
 ## Layout
 
 ```
 config/              questions.json: question wording and options (Spanish and English)
 src/                 data download, persona table, prompts, analysis
-notebooks/           Colab notebook that runs the grid
+notebooks/           Colab notebook that runs the grid (and the option rotations)
 data/processed/      persona table, real distributions, prompts
-data/results/        model outputs and analysis tables
+data/results/        model outputs and analysis tables (rotations/ for the option-order run)
 ```
 
 The CIS microdata is not redistributed here. `src/load_cis3194.py` downloads it from
 the [CIS study page](https://www.cis.es/es/estudios/redes-sociales-i-/-religion-iii-issp-?origen=estudio&idEstudio=14366).
+
+## Notes
+
+Models run in 8-bit on a Colab T4 GPU. Results can differ slightly with other hardware or library versions.
+
+Data: CIS Study 3194, *Redes Sociales (I) / Religión (III) (ISSP)*, 2017–2018, and the ISSP 2018
+Religion IV questionnaire (English wording).
+
+## License
+
+Code: MIT (see `LICENSE`). The CIS data keep their own terms of use and are not redistributed here.
