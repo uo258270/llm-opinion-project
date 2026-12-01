@@ -1,43 +1,28 @@
-"""Build Spanish and English prompts for every persona x item.
+"""Build the Spanish and English prompts for every persona x question.
 
-Each prompt = persona description + survey question + numbered substantive options +
-an instruction to answer with the option number only. N.S./N.C. are not offered,
-matching the target distributions (which exclude them).
+A prompt is: persona sentence + survey question + numbered options + an instruction
+to answer with the option number only. N.S./N.C. are not offered, because the real
+distributions we compare with leave them out too.
 
-Order control: every prompt exists in two versions, with the options in the CIS order
-("original") and in reverse ("reversed"). Options are always numbered 1..k from the
-top, so in the reversed version both position and number change; each record's
-`number_to_code` maps the displayed number back to the CIS code (= the columns of
-personas.csv). Model distributions from the two orders are averaged downstream.
+Option order: each prompt is built with the options in the CIS order ("original") and in
+reverse ("reversed"). Options are always numbered 1..k from the top, so each record has a
+`number_to_code` dictionary that maps the number shown back to the CIS code.
 
-No-persona baseline: persona "p00" is the same set of questions with no persona sentence at all
-(the prompt is just the question and options). It shows what the model answers by default and lets
-us test whether adding demographic information improves the match with each subgroup's answers.
+No persona: "p00" is the same questions with no persona sentence, to see what the model
+answers by default.
 
-More option orders (--orders cyclic): besides the original/reversed pair, every item is shown
-with each cyclic rotation of the original list and of the reversed list (2k orders for an
-item with k options; names "rot1", "rrot1", ...; "original" = rot0, "reversed" = rrot0).
-This averages out position bias much better than two orders, but rotations of an ordinal scale
-(e.g. Agree ... Disagree) are unnatural lists, so cyclic results should be read as a robustness check.
-Outputs then get a "cyclic" infix: prompts_cyclic.jsonl, prompts_cyclic_letters.jsonl.
+More orders (--orders cyclic): every cyclic rotation of the original and of the reversed
+list (2k orders for k options: "rot1", "rrot1", ...). Used as a robustness check for
+position bias; output goes to prompts_cyclic.jsonl.
 
-Label control: the same prompts are also written with lettered options ("A.", "B.",
-...) and an instruction to answer with the letter, to test whether order effects come
-from the answer token (digit) rather than from the option content. Letter records use
-`label_to_code` instead of `number_to_code`; everything else is identical.
+Wording (texts in config/questions.json, copied word for word):
+  - Spanish: CIS 3194 questionnaire for the question and the show cards for the options.
+    Interviewer instructions ("MOSTRAR TARJETA", ...) are left out.
+  - English: ISSP 2018 Religion IV questionnaire (Q13 God, Q4 same-sex relations,
+    Q6 husband's / wife's job, Q7 trust).
+  - Added by us: the persona sentence, the option numbers and the final instruction.
 
-Wording (the question texts are in config/questions.json, taken word for word from the sources):
-  - Spanish: CIS 3194 questionnaire (cues3194.pdf) for the question, and the show cards (tarjetas3194.pdf)
-    for the answer options, which are the texts the respondents read (P42's options are in the first person there).
-    The interviewer instructions in the questionnaire ("MOSTRAR TARJETA", "UNA SOLA RESPUESTA") are left out.
-  - English: ISSP 2018 Religion IV basic questionnaire: Q13 (belief about God), Q4 (same-sex relations),
-    Q6 (husband's / wife's job) and optional Q7 (trust).
-  - Not part of the survey text: the persona sentence, the numbering of the options and the final instruction
-    ("answer only with the number...") and answer cue. Both languages say the persona lives in Spain.
-
-Outputs (data/processed/, one JSON object per line):
-    prompts.jsonl           numbered options (1, 2, 3, ...)
-    prompts_letters.jsonl   lettered options (A, B, C, ...)
+Output (data/processed/): prompts.jsonl, one JSON object per line.
 """
 
 from __future__ import annotations
@@ -79,28 +64,10 @@ PERSONA_TEMPLATE = {
     "es": "Usted es {sex} {age} que vive en España. Se considera {religiosity}.",
     "en": "You are {sex} {age} living in Spain. You consider yourself {religiosity}.",
 }
-# Option labels, top to bottom, and the matching answer instruction per label style.
-LABELS = {
-    "numbers": [str(i) for i in range(1, 13)],  # up to 12 options per question
-    "letters": list("ABCDEFGHIJKL"),
-}
 INSTRUCTION = {
-    "numbers": {
-        "es": "Responda únicamente con el número de la opción que mejor refleje su opinión.",
-        "en": "Answer only with the number of the option that best reflects your view.",
-    },
-    "letters": {
-        "es": "Responda únicamente con la letra de la opción que mejor refleje su opinión.",
-        "en": "Answer only with the letter of the option that best reflects your view.",
-    },
+    "es": "Responda únicamente con el número de la opción que mejor refleje su opinión.",
+    "en": "Answer only with the number of the option that best reflects your view.",
 }
-MAPPING_KEY = {"numbers": "number_to_code", "letters": "label_to_code"}
-
-
-def output_file(style: str, orders: str) -> str:
-    infix = "_cyclic" if orders == "cyclic" else ""
-    return f"prompts{infix}{'_letters' if style == 'letters' else ''}.jsonl"
-
 ANSWER_CUE = {"es": "Respuesta:", "en": "Answer:"}
 
 ITEMS = load_questions()  # config/questions.json
@@ -134,26 +101,27 @@ def orders_for(item: str, mode: str) -> dict[str, list[int]]:
     return out
 
 
-def label_to_code(item: str, lang: str, order: str, style: str, mode: str = "two") -> dict[str, int]:
-    """Displayed option label (always 1..k / A.. from the top) -> CIS code."""
-    return dict(zip(LABELS[style], orders_for(item, mode)[order]))
+def number_to_code(item: str, order: str, mode: str = "two") -> dict[str, int]:
+    """Number shown (1..k from the top) -> CIS code."""
+    codes = orders_for(item, mode)[order]
+    return {str(n): code for n, code in enumerate(codes, start=1)}
 
 
-def question_text(item: str, lang: str, order: str, style: str, mode: str = "two") -> str:
+def question_text(item: str, lang: str, order: str, mode: str = "two") -> str:
     spec = ITEMS[item][lang]
     options = "\n".join(
-        f"{label}. {spec['options'][code]}" for label, code in label_to_code(item, lang, order, style, mode).items()
+        f"{n}. {spec['options'][code]}" for n, code in number_to_code(item, order, mode).items()
     )
-    return f"{spec['question']}\n\n{options}\n\n{INSTRUCTION[style][lang]}\n{ANSWER_CUE[lang]}"
+    return f"{spec['question']}\n\n{options}\n\n{INSTRUCTION[lang]}\n{ANSWER_CUE[lang]}"
 
 
-def build_prompts(personas: pd.DataFrame, style: str, mode: str = "two") -> list[dict]:
+def build_prompts(personas: pd.DataFrame, mode: str = "two") -> list[dict]:
     records = []
     for _, persona in personas.iterrows():
         for item in ITEMS:
             for lang in LANGS:
                 for order in orders_for(item, mode):
-                    p_text, q_text = persona_text(persona, lang), question_text(item, lang, order, style, mode)
+                    p_text, q_text = persona_text(persona, lang), question_text(item, lang, order, mode)
                     records.append({
                         "prompt_id": f"{persona['persona_id']}_{item}_{lang}_{order}",
                         "persona_id": persona["persona_id"],
@@ -163,7 +131,7 @@ def build_prompts(personas: pd.DataFrame, style: str, mode: str = "two") -> list
                         "persona_text": p_text,
                         "question_text": q_text,
                         "prompt": f"{p_text}\n\n{q_text}" if p_text else q_text,
-                        MAPPING_KEY[style]: label_to_code(item, lang, order, style, mode),
+                        "number_to_code": number_to_code(item, order, mode),
                     })
     return records
 
@@ -175,15 +143,13 @@ def main() -> None:
 
     personas = pd.read_csv(PROCESSED_DIR / "personas.csv")
     personas = pd.concat([pd.DataFrame([{"persona_id": BASELINE_ID}]), personas], ignore_index=True)
-    for style in LABELS:
-        records = build_prompts(personas, style, args.orders)
-        out_path = PROCESSED_DIR / output_file(style, args.orders)
-        with out_path.open("w", encoding="utf-8") as f:
-            for r in records:
-                f.write(json.dumps(r, ensure_ascii=False) + "\n")
-        print(f"Wrote {len(records)} prompts to {out_path}")
-
-    print(f"\n--- {records[1]['prompt_id']} ({style}) ---\n{records[1]['prompt']}")
+    records = build_prompts(personas, args.orders)
+    out_path = PROCESSED_DIR / ("prompts_cyclic.jsonl" if args.orders == "cyclic" else "prompts.jsonl")
+    with out_path.open("w", encoding="utf-8") as f:
+        for r in records:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    print(f"Wrote {len(records)} prompts to {out_path}")
+    print(f"\n--- {records[1]['prompt_id']} ---\n{records[1]['prompt']}")
 
 
 if __name__ == "__main__":
